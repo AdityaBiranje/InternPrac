@@ -1,0 +1,6 @@
+{
+  "name": "InterviewAce",
+  "description": "A Duolingo-style interview preparation app that helps you ace technical interviews through daily quizzes, streaks, badges, analytics, and Gemini AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
